@@ -1,7 +1,7 @@
 ---
 title: "Wrapping Things Up... For Now! | Project Homelab #7"
 description: The final update on Project Homelab... for now!
-date: 2026-12-04T18:00:00+0000
+date: 2026-12-04T12:15:00+0000
 categories: [DevOps]
 tags: [homelab, libvirt, opentofu, iac, ucore, cockpit, proxmox, video]
 ---
@@ -28,7 +28,7 @@ Everything is managed through Infrastructure as Code (IaC), combining Just for o
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
     <iframe
-        src="https://www.youtube.com/embed/TBD"
+        src="https://www.youtube.com/embed/mdVBA98kGO0"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
